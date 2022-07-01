@@ -1,0 +1,240 @@
+# Game Overview
+
+## Game Concept
+
+Time Hopper is a horde-like exciting game, which incorporates the best qualities found in other games in the genre, reworking their weaknesses and bringing in extra concepts.
+
+Captain Wayde is a time traveler from 2212, that, while on a routine time trip to search for anomalies, gets stuck in a time loop. In an attempt to exit this time loop, the captain builds a portal inside his ship but lacks the materials needed in order to power it. He then goes to several different locations in time to find the materials to power up this gateway. Will he find the solution he’s looking for once he powers it up?
+
+## Features
+
+Time Hopper includes the following features:
+
+- 4 different arenas where the player can fight hordes of different monsters
+- Boss fights every 5 rounds in the arenas
+- 2 player perks to be upgraded
+- 4 different guns that can be upgraded
+- Full economy system (multiple types of currency for different uses)
+- Simple and sharp user interface
+
+## Genre
+
+Time Hopper is a **Third Person Shooter (TPS)** game. It is also an **Action-Adventure** and **Horde** game.
+
+## Target Market
+
+The main target-audience are horde-mode game lovers and everyone (over 12/13 years old) who likes survival mode games which include shooting and unlocking achievements, weapons and perks.
+
+# Gameplay
+
+## Goal
+
+Time Hopper is a grinding game. The main goal of the game is to unlock the Rumble Arena, which is a special arena that brings together all of the other game arenas. In order to do so, the player has to collect different currencies from the other arenas, fighting his way through hordes of enemies and defeating bosses in epic fights.
+
+## Basic Gameplay
+
+The player can perform the following actions:
+
+- **Move** - The player can move in the different scenarios using the WASD keys on a keyboard or the left joystick on a gamepad. The player’s movement speed depends on other actions he can perform (for example, walking while reloading a gun is slower).
+- **Jump**  - The player can jump by pressing the spacebar.
+- **Shooting** - The player can shoot their weapons by pressing MOUSE1 and aim down sights by using MOUSE2.
+- **Reload** - The player can reload weapons by pressing the ‘R’ key. However, reloading is only possible if the player has spare ammo to reload and the current magazine is not full.
+- **Melee Attack** - The player can perform a melee attack by pressing the ‘V’ key. The attack consists of throwing a punch.
+
+## Enemies
+
+There are three types of enemies. Enemies spawn in their respective arena and have different behaviours. All enemies take more damage if hit on the head compared to the body.
+
+### Gladiator
+
+These enemies spawn in the Colliseum arena. They are medieval gladiators and carry a sword and a shield.
+
+![gladiator.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c2196c2e-e0f2-42b2-999c-7403ec4304b5/gladiator.png)
+
+They use their sword to attack the player when close enough and the shield is used to protect themselves from player attacks. 
+
+### Robot
+
+These enemies spawn in the Factory arena. They are mechanical robots that attack the player at a range. They shoot a bullet from their arms in the direction of the player.
+
+![robot.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1a0a8713-1dbe-4db5-b1c2-1507ae0424b2/robot.png)
+
+### Zombie
+
+These enemies spawn in the Forest arena. They are zombies that survived the end of the world and are hungry. Their attack consists of throwing punches to the player when they are close enough to hit it with the goal of killing the player to then eat its brain.
+
+![zombie.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c574144f-11e9-4ca0-9859-ec6064af7962/zombie.png)
+
+## Game Progress
+
+Game progression is a very important factor in grinding games like Time Hopper. The player can progress in many ways.
+
+Firstly, the player has a main progression line that leads it to the final goal of the game: the Rumble Arena. In order to unloch this special arena, the player has to fight in all the other arenas to gather 100 of each currency. After that, the Rumble Arena is unlocked.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84e4bf93-1ed3-4ab2-b63b-0ea44975127b/Untitled.png)
+
+Secondly, the player can improve its abilities and upgrade its weapons. This will give the player a better chance of beating more rounds in the arenas and will improve its capacity of killing enemies.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4412b1e6-b967-4547-953d-a5880740531c/Untitled.png)
+
+Finally, the player can progress in each arena, trying to beat as many rounds as possible, killing enemies and achieving the highest score possible.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3af4f32f-2ce4-4cae-86b4-dae605c4aeff/Untitled.png)
+
+## Abilities
+
+The player can improve two of its abilities.
+
+### Health
+
+The player’s health can be upgraded in the Hub. Upgrades get more expensive as they get better.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/45052278-027c-4f1e-b73a-0711ac5226e2/Untitled.png)
+
+### Starting Arena Money
+
+The player can also upgrade the starting money he starts with when joining an arena.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0446985a-4218-4520-b747-46ac60f07f43/Untitled.png)
+
+## Weapon Upgrades
+
+The player can upgrade its 4 different weapons. Weapon upgrades affect the  weapon’s damage, fire rate and range.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5bc8f8b3-ba7a-43aa-941f-7ea8ecdd635e/Untitled.png)
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/85cc1810-d62d-4544-8eee-ec4327e4ec73/Untitled.png)
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7c2e873e-e309-4d29-b22e-f75b76383149/Untitled.png)
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0c5d9832-543c-434f-ae75-e4c151b9666c/Untitled.png)
+
+## Game Economy
+
+The game has 5 different types of currency.
+
+- **Arena Currency** - This type of currency is only available inside each arena and cannot be extracted with the player. The player starts with with an initial amount of this currency everytime an arena session is started. This currency can be used to buy weapons and ammo inside an arena session.
+- **Colliseum Currency** - This currency is only dropped by the enemies in the Colliseum arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy upgrades and perks.
+- **Factory Currency -** This currency is only dropped by the enemies in the Factory arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy upgrades and perks.
+- **Forest Currency -** This currency is only dropped by the enemies in the Forest arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy upgrades and perks.
+- **Rumble Currency -** This currency is only dropped by the enemies in the Rumble arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy the higher level upgrades and perks.
+
+## Game HUD
+
+The game’s HUD is very simple. Below is  a picture denoting the various HUD elements.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7d988fa7-8baf-49fa-98fc-8fbf899b84f6/Untitled.png)
+
+1. **Player Health Bar** - Shows the player’s current health.
+2. **Number of Enemy Kills Needed** - Shows the number of enemies that need to be defeated in order to start the next round.
+3. **Currencies** - Shows the amount of each currency the player holds.
+4. **Current Round** - Shows the round the player is currently playing.
+5. **Ammo and Weapons** - Shows the current ammo the player has in its magazine and the number of ammunitions available to reload. This also shows the weapons the player currently has access to.
+6. **Tooltips** - Shows tooltips to help guide the player.
+
+# Story
+
+Captain Wayde is a time traveler from 2212, that, while on a routine time trip to search for anomalies, gets stuck in a time loop. In an attempt to exit this time loop, the captain builds a portal inside his ship but lacks the materials needed in order to power it. He then goes to several different locations in time to find the materials to power up this gateway. Will he find the solution he’s looking for once he powers it up?
+
+The time anomaly affected Captain Wayde’s ship, which can now only access three locations in different time-spaces. One of the locations is a Colliseum Arena, located in Rome, Earth in the year 70 b.C., populated by ancient rome gladiators who enjoy fighting everything that moves. Another location the ship can access is a factory in New Hope Colony, in the planet Kepler-22b, where mechanical robots live and do not want to be disturbed.. This location is trapped in the year 11574 a.C. Finally, the ship can also travel to an amazon snowforest in Old Brazil, Earth, in the year 2098 a.C., where the only inhabitants are the zombies that survived the end of the world.
+
+After some time fighting enemies on these different locations, Captain Wayde discovers a new location, affected by a space-time anomaly, which Wayde called ANOMALY GX-331. This location merges all the other location Captain Wayde has visited during his travels, bringing together all inhabitants from those locations.
+
+# Game World Description and Design
+
+There are 4 areas in the game, with 3 of them being accessible at all times (to allow material farming). Each of the arenas has a different theme and different obstacles/enemies. 
+
+To enter the 4th arena, the player needs to spend materials, which can be acquired in each arena.
+
+## Section 72 Factory (New Hope Colony, Kepler-22b) - 11574 A.D.
+
+Abandoned futuristic factory theme with metal, fire, and robots.
+
+**Enemies** - Robots (melee attacks, electricity attacks possibly).
+
+C**urrency** - Robot gears.
+
+## Colosseum (Rome, Earth) - 70 B.C.
+
+Coliseum of Rome theme.
+
+**Enemies** - Gladiators (melee attacks only).
+
+**Possible currency** - Aureus (gold)
+
+## Amazon Snowforest (Old Brazil, Earth)- 2098 A.D.
+
+Tropical forest theme with snow (global warming) and the remains of futuristic civilization.
+
+**Enemies** - Enemies with Hazmat suits (that shoot)
+
+**Possible currency** - Conserved Fuel Container
+
+The forest could contain one or more buildings with this kind of architecture (covered in snow and grass)
+
+Currency Idea
+
+## Time-Space Anomaly (Unknown) - Unknown
+
+A mix of the 3 arenas
+
+**Enemies** - All types.
+
+**Possible currency** - A special version of the 3 basic currencies.
+
+# Hub
+
+The hub is the space (the main character’s time-traveling ship) that allows the player to relax and spend their materials on weapon upgrades. It contains the following elements
+
+**Center Hexagon** - Allows the player to enter the special arena by paying a set amount of currency from each arena.
+
+**3 Portals** - Allows the player to enter each arena.
+
+**Shooting Range** - Space where the player can test weapons and train their aim.
+
+**Computer** - Going near it opens up a UI that allows the player to spend materials to upgrade their guns. The upgrades are the following:
+
+- **Basic damage boost** - can be purchased with the basic materials from the 3 arenas;
+- **Special upgrade** - can be purchased with the special materials from the special arena.
+
+# Game Level Design
+
+Designing each arena in this game required the following steps:
+
+- Importing the arena model into Unity
+- Importing the corresponding enemy model to Unity
+- Defining a Navigation Mesh that the enemies can use to locate the player
+- Program the AI for the arena enemies
+- Place the weapon shop in the arena
+- Implement the economy system for the arena
+
+# Sounds
+
+Time Hopper includes many sounds to give the player a more immersive experience. The following sounds are included in the game:
+
+- Background music for each arena and for the hub
+- Footstep sounds for the player and enemies
+- Gun sounds for all weapons (reloading, shooting, explosions etc.)
+- Voicelines for all enemies and bosses
+- Environment sounds (wind, fire sound, static noise, etc.)
+
+Furthermore, the volume of sounds can be controlled from the pause menu. The player can control the music volume and the sound effects volume in two separate sliders.
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/648c41b1-f8d2-419b-a9ab-9db0b78e584a/Untitled.png)
+
+# Game Engine
+
+Time Hopper was developed using the Unity Game Engine. The game incorporates many assets, containing 3D models developed and animated in Blender and sounds developed using FMOD.
+
+# Concept Art
+
+- First Sketch of the Main Character
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61838938-401a-4960-b21c-03daa0b6daa7/Untitled.png)
+
+- First sketches of the arena hub, main character helmet and blade
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/261cbbc1-7ede-467d-867e-2efd3fa961e6/Untitled.png)
+
+- First sketches of the extraction portal and the player’s blade
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/53cb603d-9c7b-40c6-8b52-920b73e49058/Untitled.png)
