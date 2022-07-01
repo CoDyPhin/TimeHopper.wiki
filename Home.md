@@ -237,4 +237,4 @@ Time Hopper was developed using the Unity Game Engine. The game incorporates man
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/261cbbc1-7ede-467d-867e-2efd3fa961e6/Untitled.png)
 
 - First sketches of the extraction portal and the player’s blade
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/53cb603d-9c7b-40c6-8b52-920b73e49058/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/53cb603d-9c7b-40c6-8b52-920b73e49058/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014055Z&X-Amz-Expires=86400&X-Amz-Signature=6d92a014f7e18f2704f3c9d13f6a00f6249c5cd0a997f7c62de278155d42b23e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
