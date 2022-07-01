@@ -66,7 +66,7 @@ These enemies spawn in the Forest arena. They are zombies that survived the end 
 ![zombie.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c574144f-11e9-4ca0-9859-ec6064af7962/zombie.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014647Z&X-Amz-Expires=86400&X-Amz-Signature=d64bae9d1e3ceb5ca68a617830263c6746dd93acd9d0ad16507f8aed092bfb3f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22zombie.png%22&x-id=GetObject)
 
 ### Boss
-The boss is the king of all enemies. It spawns every 5 rounds in every arena except the Rumble. The boss has both physical and ranged attacks and increased health. When dying, it drops an increased amount of the arena's currency.
+The boss, called Sylok, the Defiled Captain, is the king of all enemies. It spawns every 5 rounds in every arena except the Rumble. The boss has both physical and ranged attacks and increased health. When dying, it drops an increased amount of the arena's currency.
 
 ## Game Progress
 
