@@ -49,7 +49,7 @@ There are three types of enemies. Enemies spawn in their respective arena and ha
 
 These enemies spawn in the Colliseum arena. They are medieval gladiators and carry a sword and a shield.
 
-![gladiator.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c2196c2e-e0f2-42b2-999c-7403ec4304b5/gladiator.png)
+![gladiator.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c2196c2e-e0f2-42b2-999c-7403ec4304b5/gladiator.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014713Z&X-Amz-Expires=86400&X-Amz-Signature=b5561b2d3e9ad43673f022e43bf1c749930496d187cdc0c54002125d3e1e3472&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22gladiator.png%22&x-id=GetObject)
 
 They use their sword to attack the player when close enough and the shield is used to protect themselves from player attacks. 
 
@@ -57,13 +57,13 @@ They use their sword to attack the player when close enough and the shield is us
 
 These enemies spawn in the Factory arena. They are mechanical robots that attack the player at a range. They shoot a bullet from their arms in the direction of the player.
 
-![robot.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1a0a8713-1dbe-4db5-b1c2-1507ae0424b2/robot.png)
+![robot.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/1a0a8713-1dbe-4db5-b1c2-1507ae0424b2/robot.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014701Z&X-Amz-Expires=86400&X-Amz-Signature=3cccfab5937670c570f3fc354e60d68e1d1e584a75c0e045f17c758e75502940&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22robot.png%22&x-id=GetObject)
 
 ### Zombie
 
 These enemies spawn in the Forest arena. They are zombies that survived the end of the world and are hungry. Their attack consists of throwing punches to the player when they are close enough to hit it with the goal of killing the player to then eat its brain.
 
-![zombie.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c574144f-11e9-4ca0-9859-ec6064af7962/zombie.png)
+![zombie.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c574144f-11e9-4ca0-9859-ec6064af7962/zombie.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014647Z&X-Amz-Expires=86400&X-Amz-Signature=d64bae9d1e3ceb5ca68a617830263c6746dd93acd9d0ad16507f8aed092bfb3f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22zombie.png%22&x-id=GetObject)
 
 ## Game Progress
 
@@ -71,15 +71,15 @@ Game progression is a very important factor in grinding games like Time Hopper. 
 
 Firstly, the player has a main progression line that leads it to the final goal of the game: the Rumble Arena. In order to unloch this special arena, the player has to fight in all the other arenas to gather 100 of each currency. After that, the Rumble Arena is unlocked.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/84e4bf93-1ed3-4ab2-b63b-0ea44975127b/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/84e4bf93-1ed3-4ab2-b63b-0ea44975127b/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014633Z&X-Amz-Expires=86400&X-Amz-Signature=7e955e7ea4e02b68953dcdee34de9862d2b3d163ea31aa0cf622b74abf5e65e7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 Secondly, the player can improve its abilities and upgrade its weapons. This will give the player a better chance of beating more rounds in the arenas and will improve its capacity of killing enemies.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4412b1e6-b967-4547-953d-a5880740531c/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/4412b1e6-b967-4547-953d-a5880740531c/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014620Z&X-Amz-Expires=86400&X-Amz-Signature=084754e8d21ddd6d606bf60c3e28a1f9cb601a010dd8cdb85e781878873398cf&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 Finally, the player can progress in each arena, trying to beat as many rounds as possible, killing enemies and achieving the highest score possible.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3af4f32f-2ce4-4cae-86b4-dae605c4aeff/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/3af4f32f-2ce4-4cae-86b4-dae605c4aeff/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014609Z&X-Amz-Expires=86400&X-Amz-Signature=9ed959dbdc849847435e82e63a639d0a1585cd714ea104efe3d657f8df82f4c3&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 ## Abilities
 
@@ -89,25 +89,25 @@ The player can improve two of its abilities.
 
 The player’s health can be upgraded in the Hub. Upgrades get more expensive as they get better.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/45052278-027c-4f1e-b73a-0711ac5226e2/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/45052278-027c-4f1e-b73a-0711ac5226e2/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014552Z&X-Amz-Expires=86400&X-Amz-Signature=8802da21cf452a7a3691e8f0a3bd0a1b2e79be79b65ade30de35b63c47570c90&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 ### Starting Arena Money
 
 The player can also upgrade the starting money he starts with when joining an arena.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0446985a-4218-4520-b747-46ac60f07f43/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/0446985a-4218-4520-b747-46ac60f07f43/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014458Z&X-Amz-Expires=86400&X-Amz-Signature=482af215847d66ffa76f628c18f66b460058e9fc344c2faec74f22483ed5565c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 ## Weapon Upgrades
 
 The player can upgrade its 4 different weapons. Weapon upgrades affect the  weapon’s damage, fire rate and range.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5bc8f8b3-ba7a-43aa-941f-7ea8ecdd635e/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5bc8f8b3-ba7a-43aa-941f-7ea8ecdd635e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014444Z&X-Amz-Expires=86400&X-Amz-Signature=e8f169830fba4426ab98306bb4c886f83ba588a7a67503972d4fb4f37abddf38&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/85cc1810-d62d-4544-8eee-ec4327e4ec73/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/85cc1810-d62d-4544-8eee-ec4327e4ec73/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014434Z&X-Amz-Expires=86400&X-Amz-Signature=2af776dcfb31d8876844dc03c1133caa50466beb942a7082bca91d8b911a8fd7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7c2e873e-e309-4d29-b22e-f75b76383149/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7c2e873e-e309-4d29-b22e-f75b76383149/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014422Z&X-Amz-Expires=86400&X-Amz-Signature=b4eb5b7395b01dd8e470fa4067cb1a575db5315873f7f8cbe783d3b895ee226d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0c5d9832-543c-434f-ae75-e4c151b9666c/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/0c5d9832-543c-434f-ae75-e4c151b9666c/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014356Z&X-Amz-Expires=86400&X-Amz-Signature=b50a295b7369cfe061a15aff99afbc43c55eeb897110d796ab6861e36a3c53b2&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 ## Game Economy
 
@@ -123,7 +123,7 @@ The game has 5 different types of currency.
 
 The game’s HUD is very simple. Below is  a picture denoting the various HUD elements.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7d988fa7-8baf-49fa-98fc-8fbf899b84f6/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7d988fa7-8baf-49fa-98fc-8fbf899b84f6/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014336Z&X-Amz-Expires=86400&X-Amz-Signature=a35caa750f681c27e878073bf1890e37a3acc176adcf7327c734332baa928a77&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 1. **Player Health Bar** - Shows the player’s current health.
 2. **Number of Enemy Kills Needed** - Shows the number of enemies that need to be defeated in order to start the next round.
@@ -220,7 +220,7 @@ Time Hopper includes many sounds to give the player a more immersive experience.
 
 Furthermore, the volume of sounds can be controlled from the pause menu. The player can control the music volume and the sound effects volume in two separate sliders.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/648c41b1-f8d2-419b-a9ab-9db0b78e584a/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/648c41b1-f8d2-419b-a9ab-9db0b78e584a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014321Z&X-Amz-Expires=86400&X-Amz-Signature=8aab36b0a71800259f3dc04f2c157254cbd30a3dc255cc7a0cd70953f707b58b&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 # Game Engine
 
@@ -230,11 +230,11 @@ Time Hopper was developed using the Unity Game Engine. The game incorporates man
 
 - First Sketch of the Main Character
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61838938-401a-4960-b21c-03daa0b6daa7/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/61838938-401a-4960-b21c-03daa0b6daa7/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014220Z&X-Amz-Expires=86400&X-Amz-Signature=cd054dd3e983ba7e13e85df65a091e751ccb9f50339c441a7805cd829b470a1c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 - First sketches of the arena hub, main character helmet and blade
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/261cbbc1-7ede-467d-867e-2efd3fa961e6/Untitled.png)
+![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/261cbbc1-7ede-467d-867e-2efd3fa961e6/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014204Z&X-Amz-Expires=86400&X-Amz-Signature=c0d7bbe6daff28745d5a6a39a3c77ad686bc7ad643e201b68145b987317ffd5d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 - First sketches of the extraction portal and the player’s blade
 
