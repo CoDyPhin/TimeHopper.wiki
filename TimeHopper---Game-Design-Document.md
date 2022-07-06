@@ -63,7 +63,7 @@ These enemies spawn in the Factory arena. They are mechanical robots that attack
 
 These enemies spawn in the Forest arena. They are zombies that survived the end of the world and are hungry. Their attack consists of throwing punches to the player when they are close enough to hit it with the goal of killing the player to then eat its brain.
 
-![zombie.png](https://cdn.discordapp.com/attachments/994278613706874931/994289364869857401/zombie-removebg-preview2.png)
+![zombie.png](https://cdn.discordapp.com/attachments/994278613706874931/994289853120385115/zombie-removebg-preview3.png)
 
 ### Boss
 The boss, called Sylok, the Defiled Captain, is the king of all enemies. It spawns every 5 rounds in every arena except the Rumble. The boss has both physical and ranged attacks and increased health. When dying, it drops an increased amount of the arena's currency.
