@@ -178,44 +178,59 @@ As it was to be expected, even though ANOMALY GX-331 does seem to be the cause o
 
 ## Hub
 
-The Hub is located in Captain Wayde's spaceship and it is the neutral zone of the game, where no enemies spawn and where the player can practice his skills and control most of the game's aspects (settings, upgrades, etc.). The hub contains a main area, shown in the figure below, where the player can access the computer (where the upgrades/perks shop and the arena statistics menus are located) and enter the arenas using their respective doors.
+The Hub is located in Captain Wayde's spaceship and it is the neutral zone of the game, where no enemies spawn and where the player can practice his skills and control most of the game's aspects (settings, upgrades, etc.). The hub contains a main area, shown in the figure below, where the player can access the computer (where the upgrades/perks shop and the arena statistics menus are located) and enter the arenas using their respective doors and portals.
 
 ![hub1](https://user-images.githubusercontent.com/32621246/177539566-c266074d-ffd8-4772-80b4-7c50c2242191.PNG)
 
-The hub also contains a training area, shown in the following figure, where the player can pick any weapon and shoot at targets that randomly spawn at different locations.
+The hub also contains a training area, shown in the following figure, where the player can pick any weapon and shoot at white targets that randomly spawn at different locations.
 
 ![hub2](https://user-images.githubusercontent.com/32621246/177539578-2a676811-3f67-4cff-b4ba-3ae55628e9c1.PNG)
 
 ## Colliseum Arena
 
-This arena consists of an ancient Rome colliseum, with a wide open area where the fighting happens and many doors along the walls where enemies can spawn. Furthermore, the arena contains obstacles, like wooden boxes scattered around the fighting area.
+This arena consists of an ancient version of Rome's Colosseum, with a wide open area where the fighting happens and many doors along the walls where enemies can spawn. Furthermore, the arena contains several ground obstacles, like wooden structures and boxes scattered around the fighting area.
 
 ![coliseu1](https://user-images.githubusercontent.com/32621246/177539631-fb50a0ef-6eaf-4e15-82ec-6fd0b484f4aa.PNG)
 
+The enemy associated with this arena is the Gladiator, and the currency that drops is shown below.
+
+![colcurrency](https://cdn.discordapp.com/attachments/994278613706874931/994310428471595049/col_currency_icon.png)
+
 ## Factory Arena
 
-The Factory Arena is located indoors, inside a futuristic factory. There is a lava pit and multiple fire geizers that damage the player and the enemies when in contact. This arena also features two ramps that connect to a floating tunnel with many holes in its floor. Apart from this, there are also obstacles spread around the arena.
+The Factory Arena is located indoors, inside a futuristic factory. There is a lava pit and multiple fire geizers that damage the player and the enemies when in contact. This arena also features two ramps that connect to a floating tunnel with many holes in its floor. Apart from this, there are also several obstacles spread around the arena.
 
 ![factory1](https://user-images.githubusercontent.com/32621246/177539642-4440fd97-3ed7-4b88-9a4a-0a51ed8462d3.PNG)
 
+The enemy associated with this arena is the Robot, and the currency that drops is shown below.
+
+![faccurrency](https://cdn.discordapp.com/attachments/994278613706874931/994310447585046589/fac_currency_icon.png)
 
 ## Forest Arena
 
-This arena takes place in a forest, after the end of the world. The scenery contains abandoned buildings, trees, bushes, a river and snow.
+This arena takes place in a forest, after the end of the world. The scenery contains abandoned nuclear research buildings, trees, bushes, a river and snow.
 
 ![forest1](https://user-images.githubusercontent.com/32621246/177539656-0eb660f9-1ffd-4498-981d-1a69e2a939cd.PNG)
 
 ![forest2](https://user-images.githubusercontent.com/32621246/177539662-a7ca5c0a-e138-4b7a-95b1-9b473a1a5d1c.PNG)
 
+The enemy associated with this arena is the Zombified Captain, and the currency that drops is shown below.
 
-Designing each arena in this game required the following steps:
+![forcurrency](https://cdn.discordapp.com/attachments/994278613706874931/994310456288215161/for_currency_icon.png)
+
+Designing each of these arenas game required the following steps:
 
 - Importing the arena model into Unity
 - Importing the corresponding enemy model to Unity
-- Defining a Navigation Mesh that the enemies can use to locate the player
-- Program the AI for the arena enemies
+- Extracting the associated materials with the models and re-apply the textures and the tiling, smoothness, metallic, emission and color values
+- Defining a Navigation Mesh that the enemies can use to locate the player and move around in
+- Program the AI for each arena's enemies
 - Place the weapon shop in the arena
 - Implement the economy system for the arena
+
+## Rumble Arena
+
+TODO
 
 # Sounds
 
