@@ -72,7 +72,7 @@ The boss, called Sylok, the Defiled Captain, is the king of all enemies. It spaw
 
 Game progression is a very important factor in grinding games like Time Hopper. The player can progress in many ways.
 
-Firstly, the player has a main progression line that leads it to the final goal of the game: the Rumble Arena. In order to unloch this special arena, the player has to fight in all the other arenas to gather 100 of each currency. After that, the Rumble Arena is unlocked.
+Firstly, the player has a main progression line that leads it to the final goal of the game: the Rumble Arena. In order to unloch this special arena, the player has to fight in all the other arenas to gather 100 of each currency. After that, a one-time pass for the Rumble Arena can be purchased. This pass is valid until the player dies in the Rumble Arena, in which case a new pass needs to be bought to play that arena again.
 
 ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/84e4bf93-1ed3-4ab2-b63b-0ea44975127b/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014633Z&X-Amz-Expires=86400&X-Amz-Signature=7e955e7ea4e02b68953dcdee34de9862d2b3d163ea31aa0cf622b74abf5e65e7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
@@ -114,7 +114,7 @@ The player can upgrade its 4 different weapons. Weapon upgrades affect the  weap
 
 ## Game Economy
 
-The game has 5 different types of currency.
+One of the most complex, but engaging, features of the game is the economy system. TimeHopper contains 5 different types of currency that can be used for different purposes. Below is a small description of each type of currency.
 
 - **Arena Currency** - This type of currency is only available inside each arena and cannot be extracted with the player. The player starts with with an initial amount of this currency everytime an arena session is started. This currency can be used to buy weapons and ammo inside an arena session and obtained inside each arena.
 - **Colliseum Currency** - This currency is only dropped by the enemies in the Colliseum arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy upgrades and perks.
@@ -122,9 +122,14 @@ The game has 5 different types of currency.
 - **Forest Currency -** This currency is only dropped by the enemies in the Forest arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy upgrades and perks.
 - **Rumble Currency -** This currency is only dropped by the enemies in the Rumble arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy the higher level upgrades and perks.
 
+Firstly, the **Arena Currency** is only available inside arena sessions. Basically, when the player enters an arena, a certain amount of this currency is given (this can be upgraded in the upgrades/perks shops) and each enemy kill rewards the player with a certain amount of this currency. The player can then use it to purchase ammo and weapons in the weapons shop inside the arena. When the player leaves the arena this currency is not taken with him, neither are the weapons/ammo bought during that arena session.
+Secondly, each arena has its own type of currency, dropped by the enemies when killed with a certain chance. These currencies are global to the game and can be taken outside arenas with the player. When the player extracts successfully from an arena session, the currency obtained during that session is saved and extracted as well. However, if the player dies during an arena session, the player loses half of the currency amount obtained during that session. These currencies can be used to buy perks and upgrades and also to unlock the Rumble Arena.
+Finally, the Rumble Arena has its own type of currency, which is only dropped by the enemies in it. This is a rarer type of currency and is needed to purchase higher level upgrades and perks.
+
+
 ## Game HUD
 
-The game’s HUD is very simple. Below is  a picture denoting the various HUD elements.
+The game’s HUD is very simple. Below is a picture denoting the various HUD elements.
 
 ![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7d988fa7-8baf-49fa-98fc-8fbf899b84f6/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014336Z&X-Amz-Expires=86400&X-Amz-Signature=a35caa750f681c27e878073bf1890e37a3acc176adcf7327c734332baa928a77&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
