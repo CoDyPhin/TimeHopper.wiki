@@ -207,6 +207,31 @@ The hub is the space (the main character’s time-traveling ship) that allows th
 
 # Game Level Design
 
+## Hub
+
+The hub is located in Captain Wayde's spaceship and it is the neutral zone of the game, where no enemies spawn and where the player can practice his skills and control most of the game's aspects (settings, upgrades, etc.).
+
+![hub1](https://user-images.githubusercontent.com/32621246/177539566-c266074d-ffd8-4772-80b4-7c50c2242191.PNG)
+
+![hub2](https://user-images.githubusercontent.com/32621246/177539578-2a676811-3f67-4cff-b4ba-3ae55628e9c1.PNG)
+
+## Colliseum Arena
+
+![coliseu1](https://user-images.githubusercontent.com/32621246/177539631-fb50a0ef-6eaf-4e15-82ec-6fd0b484f4aa.PNG)
+
+
+## Factory Arena
+
+![factory1](https://user-images.githubusercontent.com/32621246/177539642-4440fd97-3ed7-4b88-9a4a-0a51ed8462d3.PNG)
+
+
+## Forest Arena
+
+![forest1](https://user-images.githubusercontent.com/32621246/177539656-0eb660f9-1ffd-4498-981d-1a69e2a939cd.PNG)
+
+![forest2](https://user-images.githubusercontent.com/32621246/177539662-a7ca5c0a-e138-4b7a-95b1-9b473a1a5d1c.PNG)
+
+
 Designing each arena in this game required the following steps:
 
 - Importing the arena model into Unity
