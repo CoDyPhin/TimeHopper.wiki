@@ -172,7 +172,7 @@ The main antagonist of Captain Wayde is known as Sylok, the Defiled Captain. Thi
 
 After some time fighting enemies on these different locations, Captain Wayde finally gathers enough materials to power up a different portal, and ends up discovering a new location. This new location seems to be largely affected by a space-time anomaly, which Wayde fears was the cause of the time loop he and Sylok got stuck in. He decided to call it ANOMALY GX-331. This location merges all the other places Captain Wayde was previously able to access during his travels and has an immense portal energy that keeps bringing together inhabitants from each one of those locations. The type of inhabitatant that gets teleported into Wayde highly depends on the conditions of the subplace he is currently in, but this did not stop an occasional inhabitant from another area to get teleported to a place he doesn't belong.
 
-As it was to be expected, even though ANOMALY GX-331 does seem to be the cause of the issue, Captain Wayde is not able to decipher how to revert it, and stays stuck in the loop. As time goes by, Wayde starts focusing more on upgrading his gear and starts going onto the arenas just for fun, growing crazier and crazier...
+As it was to be expected, even though ANOMALY GX-331 does seem to be the cause of the issue, Captain Wayde is not able to decipher how to revert it, and stays stuck in the loop. As time goes by, Wayde starts focusing more on upgrading his gear and starts going onto the to arenas to kill enemies just for fun, growing crazier and crazier...
 
 # Game Level Design
 
