@@ -49,7 +49,7 @@ There are three types of enemies. Enemies spawn in their respective arena and ha
 
 These enemies spawn in the Colliseum arena. They are medieval gladiators and carry a sword and a shield.
 
-![gladiator.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c2196c2e-e0f2-42b2-999c-7403ec4304b5/gladiator.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014713Z&X-Amz-Expires=86400&X-Amz-Signature=b5561b2d3e9ad43673f022e43bf1c749930496d187cdc0c54002125d3e1e3472&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22gladiator.png%22&x-id=GetObject)
+![gladiator.png](https://cdn.discordapp.com/attachments/965912063694213160/994277084245532774/gladiator.png)
 
 They use their sword to attack the player when close enough and the shield is used to protect themselves from player attacks. 
 
@@ -57,16 +57,18 @@ They use their sword to attack the player when close enough and the shield is us
 
 These enemies spawn in the Factory arena. They are mechanical robots that attack the player at a range. They shoot a bullet from their arms in the direction of the player.
 
-![robot.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/1a0a8713-1dbe-4db5-b1c2-1507ae0424b2/robot.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014701Z&X-Amz-Expires=86400&X-Amz-Signature=3cccfab5937670c570f3fc354e60d68e1d1e584a75c0e045f17c758e75502940&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22robot.png%22&x-id=GetObject)
+![robot.png](https://cdn.discordapp.com/attachments/965912063694213160/994277100209049752/robot.png)
 
-### Zombie
+### Zombified Captain
 
 These enemies spawn in the Forest arena. They are zombies that survived the end of the world and are hungry. Their attack consists of throwing punches to the player when they are close enough to hit it with the goal of killing the player to then eat its brain.
 
-![zombie.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/c574144f-11e9-4ca0-9859-ec6064af7962/zombie.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014647Z&X-Amz-Expires=86400&X-Amz-Signature=d64bae9d1e3ceb5ca68a617830263c6746dd93acd9d0ad16507f8aed092bfb3f&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22zombie.png%22&x-id=GetObject)
+![zombie.png](https://cdn.discordapp.com/attachments/994278613706874931/994279136740778044/zombie-removebg-preview.png)
 
 ### Boss
 The boss, called Sylok, the Defiled Captain, is the king of all enemies. It spawns every 5 rounds in every arena except the Rumble. The boss has both physical and ranged attacks and increased health. When dying, it drops an increased amount of the arena's currency.
+
+![sylok.png](https://cdn.discordapp.com/attachments/994278613706874931/994280793193074778/sylok.png)
 
 ## Game Progress
 
@@ -78,49 +80,61 @@ Firstly, the player has a main progression line that leads it to the final goal 
 
 Secondly, the player can improve its abilities and upgrade its weapons. This will give the player a better chance of beating more rounds in the arenas and will improve its capacity of killing enemies.
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/4412b1e6-b967-4547-953d-a5880740531c/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014620Z&X-Amz-Expires=86400&X-Amz-Signature=084754e8d21ddd6d606bf60c3e28a1f9cb601a010dd8cdb85e781878873398cf&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![Untitled](https://cdn.discordapp.com/attachments/994278613706874931/994278877159506112/game_progress_2.PNG)
 
 Finally, the player can progress in each arena, trying to beat as many rounds as possible, killing enemies and achieving the highest score possible.
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/3af4f32f-2ce4-4cae-86b4-dae605c4aeff/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014609Z&X-Amz-Expires=86400&X-Amz-Signature=9ed959dbdc849847435e82e63a639d0a1585cd714ea104efe3d657f8df82f4c3&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![Untitled](https://cdn.discordapp.com/attachments/994278613706874931/994278874374492170/game_progress_3.PNG)
 
-## Abilities
+## Upgrades
 
-The player can improve two of its abilities.
+In TimeHopper, the main way to reward the player for their progression is by adding the possibility to keep upgrading some character stats (called abilities) and all of the available weapons, for as long as the player wants (there's no upgrade cap, but upgrades get considerably more expensive as they get better).
 
-### Health
+### Abilities
 
-The player’s health can be upgraded in the Hub. Upgrades get more expensive as they get better.
+In the Hub's Computer, the player may choose to improve two abilities: maximum health points and starting arena money. Abilities cost more to upgrade than weapons, as they are rewarded in every arena run from start to finish.
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/45052278-027c-4f1e-b73a-0711ac5226e2/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014552Z&X-Amz-Expires=86400&X-Amz-Signature=8802da21cf452a7a3691e8f0a3bd0a1b2e79be79b65ade30de35b63c47570c90&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+#### Maximum Health Points
 
-### Starting Arena Money
+The player’s maximum health is one of the abilities that can be upgraded in the Hub's Computer. 
 
-The player can also upgrade the starting money he starts with when joining an arena.
+![MaxHP.png](https://cdn.discordapp.com/attachments/994278613706874931/994278874978463804/abilities_1.PNG)
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/0446985a-4218-4520-b747-46ac60f07f43/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014458Z&X-Amz-Expires=86400&X-Amz-Signature=482af215847d66ffa76f628c18f66b460058e9fc344c2faec74f22483ed5565c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+#### Starting Arena Money
 
-## Weapon Upgrades
+The player can also upgrade the starting money he starts with when joining an arena to spend on the weapon shop.
 
-The player can upgrade its 4 different weapons. Weapon upgrades affect the  weapon’s damage, fire rate and range.
+![StartingArenaMoney.png](https://cdn.discordapp.com/attachments/994278613706874931/994278875234324570/abilities_2.PNG)
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5bc8f8b3-ba7a-43aa-941f-7ea8ecdd635e/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014444Z&X-Amz-Expires=86400&X-Amz-Signature=e8f169830fba4426ab98306bb4c886f83ba588a7a67503972d4fb4f37abddf38&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+### Weapon Upgrades
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/85cc1810-d62d-4544-8eee-ec4327e4ec73/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014434Z&X-Amz-Expires=86400&X-Amz-Signature=2af776dcfb31d8876844dc03c1133caa50466beb942a7082bca91d8b911a8fd7&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+The player can upgrade the 4 different weapons. Weapon upgrades affect several stats, the most important ones being the weapon’s damage, fire rate and range.
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7c2e873e-e309-4d29-b22e-f75b76383149/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014422Z&X-Amz-Expires=86400&X-Amz-Signature=b4eb5b7395b01dd8e470fa4067cb1a575db5315873f7f8cbe783d3b895ee226d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+#### Pistol
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/0c5d9832-543c-434f-ae75-e4c151b9666c/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014356Z&X-Amz-Expires=86400&X-Amz-Signature=b50a295b7369cfe061a15aff99afbc43c55eeb897110d796ab6861e36a3c53b2&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![Pistol.png](https://cdn.discordapp.com/attachments/994278613706874931/994278821857611856/weapon_upgrades_1.PNG)
+
+#### Assault Rifle
+
+![AR.png](https://cdn.discordapp.com/attachments/994278613706874931/994278823308828672/weapon_upgrades_2.PNG)
+
+#### Shotgun
+
+![SG.png](https://cdn.discordapp.com/attachments/994278613706874931/994278823736643666/weapon_upgrades_3.PNG)
+
+#### Rocket Launcher
+
+![RL.png](https://cdn.discordapp.com/attachments/994278613706874931/994278824051228842/weapon_upgrades_4.PNG)
 
 ## Game Economy
 
 One of the most complex, but engaging, features of the game is the economy system. TimeHopper contains 5 different types of currency that can be used for different purposes. Below is a small description of each type of currency.
 
-- **Arena Currency** - This type of currency is only available inside each arena and cannot be extracted with the player. The player starts with with an initial amount of this currency everytime an arena session is started. This currency can be used to buy weapons and ammo inside an arena session and obtained inside each arena.
-- **Colliseum Currency** - This currency is only dropped by the enemies in the Colliseum arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy upgrades and perks.
-- **Factory Currency -** This currency is only dropped by the enemies in the Factory arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy upgrades and perks.
-- **Forest Currency -** This currency is only dropped by the enemies in the Forest arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy upgrades and perks.
-- **Rumble Currency -** This currency is only dropped by the enemies in the Rumble arena. This currency cannot be used inside the arena sessions, but can be used in the hub to buy the higher level upgrades and perks.
+- **Arena Currency/Money** - This type of currency is only available inside of each arena and cannot be extracted with the player. The player starts with with an initial amount of this currency, depending on his Starting Money ability, everytime an arena run is started. This currency can be used to buy weapons and ammo inside an arena run and is obtained the same way inside each arena: it gets automatically rewarded to the player for each kill and the amount given to them increases every round.
+- **Colliseum Currency** - This currency is dropped randomly by the enemies associated with the Colliseum arena - the Gladiators - or by Sylok after being defeated in the Colliseum. This currency cannot be used during the arena runs, but can be used together with the other currencies in the Hub to buy the Rumble arena pass and/or upgrades.
+- **Factory Currency -** This currency is dropped randomly by the enemies associated with the Factory arena - the Robots - or by Sylok after being defeated in the Factory. This currency cannot be used during the arena runs, but can be used together with the other currencies in the Hub to buy the Rumble arena pass and/or upgrades.
+- **Forest Currency -** This currency is dropped randomly by the enemies associated with the Forest arena - the Zombified Captains - or by Sylok after being defeated in the Factory. This currency cannot be used during the arena runs, but can be used together with the other currencies in the Hub to buy the Rumble arena pass and/or upgrades.
+- **Rumble Currency -** This currency is only dropped in the Rumble Arena, but it can be dropped by any type of enemy. However, it's considerably rarer than the other currencies (lower drop percentage). Similarly to the others, this currency cannot be used inside the arena runs, but it's fundamental to buy higher level upgrades in the Hub.
 
 Firstly, the **Arena Currency** is only available inside arena sessions. Basically, when the player enters an arena, a certain amount of this currency is given (this can be upgraded in the upgrades/perks shops) and each enemy kill rewards the player with a certain amount of this currency. The player can then use it to purchase ammo and weapons in the weapons shop inside the arena. When the player leaves the arena this currency is not taken with him, neither are the weapons/ammo bought during that arena session.
 Secondly, each arena has its own type of currency, dropped by the enemies when killed with a certain chance. These currencies are global to the game and can be taken outside arenas with the player. When the player extracts successfully from an arena session, the currency obtained during that session is saved and extracted as well. However, if the player dies during an arena session, the player loses half of the currency amount obtained during that session. These currencies can be used to buy perks and upgrades and also to unlock the Rumble Arena.
@@ -213,12 +227,12 @@ Time Hopper was developed using the Unity Game Engine. The game incorporates man
 
 - First Sketch of the Main Character
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/61838938-401a-4960-b21c-03daa0b6daa7/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014220Z&X-Amz-Expires=86400&X-Amz-Signature=cd054dd3e983ba7e13e85df65a091e751ccb9f50339c441a7805cd829b470a1c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![MainCharacterCA.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/61838938-401a-4960-b21c-03daa0b6daa7/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014220Z&X-Amz-Expires=86400&X-Amz-Signature=cd054dd3e983ba7e13e85df65a091e751ccb9f50339c441a7805cd829b470a1c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
 
 - First sketches of the arena hub, main character helmet and blade
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/261cbbc1-7ede-467d-867e-2efd3fa961e6/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014204Z&X-Amz-Expires=86400&X-Amz-Signature=c0d7bbe6daff28745d5a6a39a3c77ad686bc7ad643e201b68145b987317ffd5d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![HubHelmetBladeCA.png](https://cdn.discordapp.com/attachments/994278613706874931/994278875762798663/concept_art_2.PNG)
 
 - First sketches of the extraction portal and the player’s blade
 
-![Untitled](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/53cb603d-9c7b-40c6-8b52-920b73e49058/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014055Z&X-Amz-Expires=86400&X-Amz-Signature=6d92a014f7e18f2704f3c9d13f6a00f6249c5cd0a997f7c62de278155d42b23e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
+![ExtractionBladeCA](https://cdn.discordapp.com/attachments/994278613706874931/994278876006076466/concept_art_3.PNG)
