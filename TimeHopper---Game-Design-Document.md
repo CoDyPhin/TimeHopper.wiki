@@ -148,84 +148,34 @@ The time anomaly affected Captain Wayde’s ship, which can now only access thre
 
 After some time fighting enemies on these different locations, Captain Wayde discovers a new location, affected by a space-time anomaly, which Wayde called ANOMALY GX-331. This location merges all the other location Captain Wayde has visited during his travels, bringing together all inhabitants from those locations.
 
-# Game World Description and Design
-
-There are 4 areas in the game, with 3 of them being accessible at all times (to allow material farming). Each of the arenas has a different theme and different obstacles/enemies. 
-
-To enter the 4th arena, the player needs to spend materials, which can be acquired in each arena.
-
-## Section 72 Factory (New Hope Colony, Kepler-22b) - 11574 A.D.
-
-Abandoned futuristic factory theme with metal, fire, and robots.
-
-**Enemies** - Robots (melee attacks, electricity attacks possibly).
-
-C**urrency** - Robot gears.
-
-## Colosseum (Rome, Earth) - 70 B.C.
-
-Coliseum of Rome theme.
-
-**Enemies** - Gladiators (melee attacks only).
-
-**Possible currency** - Aureus (gold)
-
-## Amazon Snowforest (Old Brazil, Earth)- 2098 A.D.
-
-Tropical forest theme with snow (global warming) and the remains of futuristic civilization.
-
-**Enemies** - Enemies with Hazmat suits (that shoot)
-
-**Possible currency** - Conserved Fuel Container
-
-The forest could contain one or more buildings with this kind of architecture (covered in snow and grass)
-
-Currency Idea
-
-## Time-Space Anomaly (Unknown) - Unknown
-
-A mix of the 3 arenas
-
-**Enemies** - All types.
-
-**Possible currency** - A special version of the 3 basic currencies.
-
-# Hub
-
-The hub is the space (the main character’s time-traveling ship) that allows the player to relax and spend their materials on weapon upgrades. It contains the following elements
-
-**Center Hexagon** - Allows the player to enter the special arena by paying a set amount of currency from each arena.
-
-**3 Portals** - Allows the player to enter each arena.
-
-**Shooting Range** - Space where the player can test weapons and train their aim.
-
-**Computer** - Going near it opens up a UI that allows the player to spend materials to upgrade their guns. The upgrades are the following:
-
-- **Basic damage boost** - can be purchased with the basic materials from the 3 arenas;
-- **Special upgrade** - can be purchased with the special materials from the special arena.
-
 # Game Level Design
 
 ## Hub
 
-The hub is located in Captain Wayde's spaceship and it is the neutral zone of the game, where no enemies spawn and where the player can practice his skills and control most of the game's aspects (settings, upgrades, etc.).
+The hub is located in Captain Wayde's spaceship and it is the neutral zone of the game, where no enemies spawn and where the player can practice his skills and control most of the game's aspects (settings, upgrades, etc.). The hub contains a main area, shown in the figure below, where the player can access the computer (where the upgrades/perks shop and the arena statistics menus are located) and enter the arenas using their respective doors.
 
 ![hub1](https://user-images.githubusercontent.com/32621246/177539566-c266074d-ffd8-4772-80b4-7c50c2242191.PNG)
+
+The hub also contains a training area, shown in the following figure, where the player can pick any weapon and shoot at targets that randomly spawn at different locations.
 
 ![hub2](https://user-images.githubusercontent.com/32621246/177539578-2a676811-3f67-4cff-b4ba-3ae55628e9c1.PNG)
 
 ## Colliseum Arena
 
+This arena consists of an ancient Rome colliseum, with a wide open area where the fighting happens and many doors along the walls where enemies can spawn. Furthermore, the arena contains obstacles, like wooden boxes scattered around the fighting area.
+
 ![coliseu1](https://user-images.githubusercontent.com/32621246/177539631-fb50a0ef-6eaf-4e15-82ec-6fd0b484f4aa.PNG)
 
-
 ## Factory Arena
+
+The Factory Arena is located indoors, inside a futuristic factory. There is a lava pit and multiple fire geizers that damage the player and the enemies when in contact. This arena also features two ramps that connect to a floating tunnel with many holes in its floor. Apart from this, there are also obstacles spread around the arena.
 
 ![factory1](https://user-images.githubusercontent.com/32621246/177539642-4440fd97-3ed7-4b88-9a4a-0a51ed8462d3.PNG)
 
 
 ## Forest Arena
+
+This arena takes place in a forest, after the end of the world. The scenery contains abandoned buildings, trees, bushes, a river and snow.
 
 ![forest1](https://user-images.githubusercontent.com/32621246/177539656-0eb660f9-1ffd-4498-981d-1a69e2a939cd.PNG)
 
