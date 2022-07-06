@@ -230,7 +230,7 @@ Designing each of these arenas game required the following steps:
 
 ## Rumble Arena
 
-TODO
+//TODO
 
 # Sounds
 
@@ -263,3 +263,5 @@ Time Hopper was developed using the Unity Game Engine. The game incorporates man
 - First sketches of the extraction portal and the player’s blade
 
 ![ExtractionBladeCA](https://cdn.discordapp.com/attachments/994278613706874931/994278876006076466/concept_art_3.PNG)
+
+//TODO: Add loading screens
