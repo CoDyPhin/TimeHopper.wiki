@@ -254,6 +254,13 @@ In this arena, there is no weapon shop, so the player starts with all of the wea
 
 ![rumblecurrency](https://cdn.discordapp.com/attachments/994278613706874931/994310468812427356/rum_currency_icon.png)
 
+Designing this arena proved to be an exquisite challenge:
+- A Unity scene with elements from all other scenes had to be created
+- Each structure had to be carefully thought out because of the portal's physics and the navigation meshes for enemies
+- The portal mechanics and position calculation proved to be incredibly difficult, because of the randomness in rotation and positioning of the portals
+- Due to the calculation of spawn positions being very resource intensive, enemy spawn positions were defined to be the same as the player's starting positions, which sometimes leads to enemy stacking and unexpected physics colisions between the player and the enemies
+- The enemy spawners were very hard to balance, since there is no boss fight and in this arena the player starts with every weapon and ammo
+
 # Sounds
 
 Time Hopper includes many sounds to give the player a more immersive experience. The following sounds are included in the game:
