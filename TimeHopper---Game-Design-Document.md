@@ -230,7 +230,25 @@ Designing each of these arenas game required the following steps:
 
 ## Rumble Arena
 
-//TODO
+The Rumble Arena is a junction of all of the 3 arenas described above, with a few special rules. Since it represents a time-space anomaly, the sky resembles the apocalypse as everything has purple lighting. The most important part about the Rumble Arena is the presence of dividing portals in all of the segments of the locations present in this anomaly. Each run is different, as everytime the Rumble is loaded, the dividing portals randomly get a rotation angle and the player's and enemies' default spawn positions change accordingly.
+
+The segments and the portals that lead to the other arenas can be seen below. Even in-game, in some of the segments, you can see the portals from other segments in the distance.
+![rumbleportals](https://cdn.discordapp.com/attachments/994278613706874931/994978447933849671/unknown.png)
+
+One possible Colliseum segment in the Rumble Arena 
+![rumblecol](https://cdn.discordapp.com/attachments/994278613706874931/994978963388633088/unknown.png)
+
+One possible Factory segment in the Rumble Arena 
+![rumblefac](https://cdn.discordapp.com/attachments/994278613706874931/994978086040907777/unknown.png)
+
+One possible Forest segment in the Rumble Arena 
+![rumblefor](https://cdn.discordapp.com/attachments/994278613706874931/994979466013065266/unknown.png)
+
+When the player goes through a portal, it leads to another segment randomly - this is, if you're in the forest, by going through the portal, there's 50% chance to go to the colliseum and 50% chance to go to the factory. The position that the portal leads to is dynamically calculated, as it highly depends on the random rotation of the portals, making it an even furtherly remarkable and unique experience for the player in each run.
+
+In this arena, there is no weapon shop, so the player starts with all of the weapons in his arsenal. Regarding ammo, it automatically refills everytime a new round is started. The drop rates of enemies are also incredibly higher when it comes to currency from the other arenas, and have a small chance of dropping a special currency that can only be found in this arena, which can be found below.
+
+![rumblecurrency](https://cdn.discordapp.com/attachments/994278613706874931/994310468812427356/rum_currency_icon.png)
 
 # Sounds
 
