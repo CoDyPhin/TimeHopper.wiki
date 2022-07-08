@@ -281,6 +281,7 @@ Time Hopper was developed using the Unity Game Engine. The game incorporates man
 
 # Concept Art
 
+## Brainstorming Concept Art
 - First Sketch of the Main Character
 
 ![MainCharacterCA.png](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/61838938-401a-4960-b21c-03daa0b6daa7/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20220701%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20220701T014220Z&X-Amz-Expires=86400&X-Amz-Signature=cd054dd3e983ba7e13e85df65a091e751ccb9f50339c441a7805cd829b470a1c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22&x-id=GetObject)
@@ -293,4 +294,24 @@ Time Hopper was developed using the Unity Game Engine. The game incorporates man
 
 ![ExtractionBladeCA](https://cdn.discordapp.com/attachments/994278613706874931/994278876006076466/concept_art_3.PNG)
 
-//TODO: Add loading screens
+## Concept Art designed for loading screens and usability
+
+- Colliseum's loading screen
+
+![ColLS](https://cdn.discordapp.com/attachments/994278613706874931/994987054360444928/coliseu_render.png)
+
+- Factory's loading screen
+
+![FacLS](https://cdn.discordapp.com/attachments/994278613706874931/994987082789441606/sci-fi_render.png)
+
+- Forest's loading screen
+
+![ForLS](https://cdn.discordapp.com/attachments/994278613706874931/994987075491332097/forest_render.png)
+
+- Rumble's loading screen
+
+![RumbleLS](https://cdn.discordapp.com/attachments/994278613706874931/994987078012108810/rumble_render.png)
+
+- The Hub's concept art (unused in-game)
+
+![TheHub](https://cdn.discordapp.com/attachments/994278613706874931/994987060551233546/hub_render.png)
